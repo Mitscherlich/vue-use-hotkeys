@@ -41,7 +41,7 @@
     "@testing-library/jest-dom": "^7.0.0",
     "@testing-library/vue": "^8.1.0",
     "@vitejs/plugin-vue": "^6.0.8",
-    "jsdom": "^30.0.1",
+    "jsdom": "^31.0.0",
     "rsbuild-plugin-unplugin-vue": "^0.2.0",
     "typescript": "^6.0.3",
     "vitest": "^4.1.10",
