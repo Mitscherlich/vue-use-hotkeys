@@ -17,7 +17,7 @@ importers:
         version: 2.6.10
       '@rsbuild/core':
         specifier: ~2.3.0
-        version: 2.3.9
+        version: 2.3.10
       '@rslib/core':
         specifier: ^1.0.0
         version: 1.1.1(typescript@7.0.2)
@@ -35,7 +35,7 @@ importers:
         version: 31.0.1
       rsbuild-plugin-unplugin-vue:
         specifier: ^0.2.0
-        version: 0.2.0(@rsbuild/core@2.3.9)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(rolldown@1.2.2)(vue@3.5.47(typescript@7.0.2))
+        version: 0.2.0(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(rolldown@1.2.2)(vue@3.5.47(typescript@7.0.2))
       typescript:
         specifier: ^7.0.0
         version: 7.0.2
@@ -298,8 +298,8 @@ packages:
   '@rolldown/pluginutils@1.1.1':
     resolution: {integrity: sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA==}
 
-  '@rsbuild/core@2.3.9':
-    resolution: {integrity: sha512-lEgUWcZi7vGOKQZx+eqAM3Y5Cm6gAp7i80Bu6r73EoQgslH7cd6GGUnPwK5aPeYn7mjG0XKnZJ0pd6YEHQKIzw==}
+  '@rsbuild/core@2.3.10':
+    resolution: {integrity: sha512-XNxlOagAU9yMszSZLmOOO1CSNbSEErg7Y4S8PxjE8OreJCjWb5PFfEc/xtpzULtM2ZqFShMLzQ5XsAD7BwIE2A==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -1769,7 +1769,7 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.1': {}
 
-  '@rsbuild/core@2.3.9':
+  '@rsbuild/core@2.3.10':
     dependencies:
       '@rspack/core': 2.3.7(@swc/helpers@0.5.24)
       '@swc/helpers': 0.5.24
@@ -1778,8 +1778,8 @@ snapshots:
 
   '@rslib/core@1.1.1(typescript@7.0.2)':
     dependencies:
-      '@rsbuild/core': 2.3.9
-      rsbuild-plugin-dts: 1.1.1(@rsbuild/core@2.3.9)(typescript@7.0.2)
+      '@rsbuild/core': 2.3.10
+      rsbuild-plugin-dts: 1.1.1(@rsbuild/core@2.3.10)(typescript@7.0.2)
     optionalDependencies:
       typescript: 7.0.2
     transitivePeerDependencies:
@@ -2699,9 +2699,9 @@ snapshots:
       '@rolldown/binding-win32-arm64-msvc': 1.2.2
       '@rolldown/binding-win32-x64-msvc': 1.2.2
 
-  rsbuild-plugin-dts@1.1.1(@rsbuild/core@2.3.9)(typescript@7.0.2):
+  rsbuild-plugin-dts@1.1.1(@rsbuild/core@2.3.10)(typescript@7.0.2):
     dependencies:
-      '@rsbuild/core': 2.3.9
+      '@rsbuild/core': 2.3.10
       '@swc-next/parser': 0.9.1
       '@swc-next/walker': 0.9.1
     optionalDependencies:
@@ -2709,11 +2709,11 @@ snapshots:
     transitivePeerDependencies:
       - '@swc-next/parser-binding-wasm'
 
-  rsbuild-plugin-unplugin-vue@0.2.0(@rsbuild/core@2.3.9)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(rolldown@1.2.2)(vue@3.5.47(typescript@7.0.2)):
+  rsbuild-plugin-unplugin-vue@0.2.0(@rsbuild/core@2.3.10)(@rspack/core@2.3.7(@swc/helpers@0.5.24))(rolldown@1.2.2)(vue@3.5.47(typescript@7.0.2)):
     dependencies:
       unplugin-vue: 7.2.0(@rspack/core@2.3.7(@swc/helpers@0.5.24))(rolldown@1.2.2)(vue@3.5.47(typescript@7.0.2))
     optionalDependencies:
-      '@rsbuild/core': 2.3.9
+      '@rsbuild/core': 2.3.10
     transitivePeerDependencies:
       - '@farmfe/core'
       - '@rspack/core'
